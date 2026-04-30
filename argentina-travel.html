@@ -1,0 +1,1704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Argentina — Land of Fire & Passion</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Josefin+Sans:wght@300;400;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sky: #0f1b3d;
+    --sky2: #1a2f5e;
+    --gold: #c9922a;
+    --gold-light: #e8b84b;
+    --cream: #f5f0e8;
+    --earth: #6b3f1f;
+    --sage: #3d5a3e;
+    --rust: #9e3f28;
+    --white: #fdfaf5;
+    --dark: #0a0e1a;
+    --text: #1c1c1c;
+  }
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Josefin Sans', sans-serif; background: var(--dark); color: var(--cream); overflow-x: hidden; }
+
+  /* ===== NAV ===== */
+  nav {
+    position: fixed; top:0; left:0; width:100%; z-index:1000;
+    background: rgba(10,14,26,0.92); backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,146,42,0.3);
+    padding: 0 3rem;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 70px;
+  }
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem; font-weight: 900; letter-spacing: 2px;
+    color: var(--gold-light);
+    text-decoration: none;
+  }
+  .nav-logo span { color: var(--cream); font-style: italic; }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a {
+    text-decoration: none; color: var(--cream); font-size: 0.75rem;
+    letter-spacing: 2px; text-transform: uppercase; font-weight: 600;
+    transition: color 0.3s; padding-bottom: 4px;
+    border-bottom: 1px solid transparent;
+  }
+  .nav-links a:hover { color: var(--gold-light); border-bottom-color: var(--gold-light); }
+  .nav-cta {
+    background: var(--gold); color: var(--dark); border: none;
+    padding: 10px 22px; font-family: 'Josefin Sans', sans-serif;
+    font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase;
+    font-weight: 700; cursor: pointer; transition: background 0.3s;
+    text-decoration: none;
+  }
+  .nav-cta:hover { background: var(--gold-light); }
+
+  /* ===== HERO ===== */
+  .hero {
+    height: 100vh; position: relative; display: flex; align-items: center;
+    overflow: hidden;
+    background: linear-gradient(165deg, #0a0e1a 0%, #0f1b3d 40%, #1a2020 100%);
+  }
+  .hero-bg {
+    position: absolute; inset:0;
+    background-image:
+      radial-gradient(ellipse 60% 40% at 75% 50%, rgba(201,146,42,0.12) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 60% at 20% 80%, rgba(61,90,62,0.15) 0%, transparent 60%),
+      radial-gradient(ellipse 30% 30% at 10% 10%, rgba(30,50,110,0.3) 0%, transparent 50%);
+  }
+  .hero-grid {
+    position: absolute; inset:0; opacity:0.04;
+    background-image: linear-gradient(var(--gold) 1px, transparent 1px),
+      linear-gradient(90deg, var(--gold) 1px, transparent 1px);
+    background-size: 80px 80px;
+  }
+  .hero-content {
+    position: relative; z-index: 2;
+    padding: 0 6rem; max-width: 900px;
+    animation: fadeUp 1.2s ease forwards;
+  }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(40px);} to { opacity:1; transform:none;} }
+  .hero-eyebrow {
+    font-size: 0.72rem; letter-spacing: 5px; text-transform: uppercase;
+    color: var(--gold); font-weight: 700; margin-bottom: 1.5rem;
+    display: flex; align-items: center; gap: 1rem;
+  }
+  .hero-eyebrow::before {
+    content: ''; display:block; width:50px; height:1px; background: var(--gold);
+  }
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(4rem, 8vw, 7.5rem);
+    font-weight: 900; line-height: 0.95;
+    color: var(--white);
+    margin-bottom: 1.5rem;
+  }
+  .hero-title em { color: var(--gold-light); font-style: italic; display: block; }
+  .hero-subtitle {
+    font-family: 'EB Garamond', serif;
+    font-size: 1.25rem; line-height: 1.7;
+    color: rgba(245,240,232,0.75); max-width: 520px; margin-bottom: 3rem;
+    font-style: italic;
+  }
+  .hero-actions { display: flex; gap: 1.5rem; align-items: center; }
+  .btn-primary {
+    background: var(--gold); color: var(--dark);
+    padding: 16px 36px; font-family: 'Josefin Sans', sans-serif;
+    font-size: 0.72rem; letter-spacing: 3px; text-transform: uppercase; font-weight: 700;
+    text-decoration: none; transition: all 0.3s; display: inline-block;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+  .btn-ghost {
+    color: var(--cream); font-size: 0.72rem; letter-spacing: 3px; text-transform: uppercase;
+    font-weight: 600; text-decoration: none; display: flex; align-items: center; gap: 10px;
+    transition: color 0.3s;
+  }
+  .btn-ghost:hover { color: var(--gold-light); }
+  .btn-ghost::after { content: '→'; font-size: 1.1rem; transition: transform 0.3s; }
+  .btn-ghost:hover::after { transform: translateX(5px); }
+  .hero-scroll {
+    position: absolute; bottom: 3rem; left: 6rem; z-index:2;
+    display: flex; align-items: center; gap: 1rem;
+    font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase; color: rgba(245,240,232,0.4);
+  }
+  .scroll-line {
+    width: 40px; height: 1px; background: rgba(245,240,232,0.3);
+    animation: scrollPulse 2s ease infinite;
+  }
+  @keyframes scrollPulse { 0%,100%{opacity:0.3;width:40px} 50%{opacity:1;width:60px} }
+  .hero-stat-strip {
+    position: absolute; right:0; top:50%; transform:translateY(-50%);
+    display: flex; flex-direction: column; gap:0;
+    border-left: 1px solid rgba(201,146,42,0.2);
+  }
+  .hero-stat {
+    padding: 2rem 2.5rem; border-bottom: 1px solid rgba(201,146,42,0.15);
+    text-align: center;
+  }
+  .hero-stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem; font-weight: 900; color: var(--gold-light);
+    display: block;
+  }
+  .hero-stat-lbl {
+    font-size: 0.62rem; letter-spacing: 2px; text-transform: uppercase;
+    color: rgba(245,240,232,0.5); margin-top: 4px; display: block;
+  }
+
+  /* ===== SECTIONS ===== */
+  section { padding: 7rem 6rem; }
+  .section-label {
+    font-size: 0.68rem; letter-spacing: 5px; text-transform: uppercase;
+    color: var(--gold); font-weight: 700; margin-bottom: 1rem;
+    display: flex; align-items: center; gap: 1rem;
+  }
+  .section-label::before { content:''; display:block; width:30px; height:1px; background:var(--gold); }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.2rem, 4vw, 3.8rem);
+    font-weight: 900; line-height: 1.1; color: var(--white);
+    margin-bottom: 1.5rem;
+  }
+  .section-title em { color: var(--gold-light); font-style: italic; }
+  .section-body {
+    font-family: 'EB Garamond', serif;
+    font-size: 1.15rem; line-height: 1.8; color: rgba(245,240,232,0.75);
+    max-width: 640px; font-style: italic;
+  }
+  .divider {
+    width: 100%; height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(201,146,42,0.4), transparent);
+    margin: 0;
+  }
+
+  /* ===== DESTINATIONS GRID ===== */
+  #destinations { background: var(--dark); }
+  .dest-intro { max-width: 600px; margin-bottom: 4rem; }
+  .destinations-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    gap: 2px;
+  }
+  .dest-card {
+    position: relative; overflow: hidden; cursor: pointer;
+    aspect-ratio: 3/4;
+  }
+  .dest-card:nth-child(1) { grid-column: 1 / 3; grid-row: 1; aspect-ratio: unset; min-height: 520px; }
+  .dest-card:nth-child(4) { grid-column: 2 / 4; grid-row: 2; aspect-ratio: unset; min-height: 380px; }
+  .dest-bg {
+    position: absolute; inset:0; transition: transform 0.7s ease;
+    background-size: cover; background-position: center;
+  }
+  .dest-card:hover .dest-bg { transform: scale(1.08); }
+  .dest-overlay {
+    position: absolute; inset:0;
+    background: linear-gradient(to top, rgba(10,14,26,0.95) 0%, rgba(10,14,26,0.2) 50%, transparent 100%);
+  }
+  .dest-content {
+    position: absolute; bottom:0; left:0; right:0; padding: 2rem 2.5rem;
+  }
+  .dest-tag {
+    display: inline-block; background: var(--gold);
+    color: var(--dark); font-size: 0.6rem; letter-spacing: 2px;
+    text-transform: uppercase; font-weight: 700; padding: 4px 10px; margin-bottom: 0.75rem;
+  }
+  .dest-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.9rem; font-weight: 900; color: var(--white);
+    line-height: 1.1; margin-bottom: 0.5rem;
+  }
+  .dest-desc {
+    font-family: 'EB Garamond', serif;
+    font-size: 0.95rem; line-height: 1.6; color: rgba(245,240,232,0.7);
+    font-style: italic; max-width: 420px;
+  }
+  .dest-card:nth-child(1) .dest-name { font-size: 3rem; }
+  .dest-arrow {
+    position: absolute; top: 2rem; right: 2rem;
+    width: 44px; height: 44px;
+    border: 1px solid rgba(201,146,42,0.4);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold); font-size: 1.2rem;
+    opacity: 0; transform: translateY(-8px);
+    transition: all 0.4s ease;
+  }
+  .dest-card:hover .dest-arrow { opacity:1; transform:none; }
+  /* Destination background colors (representative) */
+  .dest-card:nth-child(1) .dest-bg { background: linear-gradient(135deg, #1a3a1a 0%, #2d5a2d 30%, #4a7c4a 60%, #8bae8b 100%); }
+  .dest-card:nth-child(2) .dest-bg { background: linear-gradient(135deg, #0d0d2b 0%, #1a1a4e 40%, #2e2e8a 70%, #4848c8 100%); }
+  .dest-card:nth-child(3) .dest-bg { background: linear-gradient(135deg, #2b0d0d 0%, #5e1a1a 40%, #9e3a2a 70%, #c85050 100%); }
+  .dest-card:nth-child(4) .dest-bg { background: linear-gradient(135deg, #0d1f2b 0%, #1a3a4e 40%, #2a5e7c 70%, #5698b8 100%); }
+  .dest-card:nth-child(5) .dest-bg { background: linear-gradient(135deg, #1a1a0d 0%, #3a3a1a 40%, #7c7c2a 70%, #bcbc60 100%); }
+  .dest-card:nth-child(6) .dest-bg { background: linear-gradient(135deg, #1a0d0d 0%, #3a1a0d 40%, #7c3a0d 70%, #c87028 100%); }
+
+  /* ===== EXPERIENCES ===== */
+  #experiences { background: #080c18; }
+  .exp-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 4rem; }
+  .exp-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5px; background: rgba(201,146,42,0.1);
+  }
+  .exp-card {
+    background: var(--dark); padding: 3rem 2.5rem;
+    border-bottom: 3px solid transparent;
+    transition: border-color 0.3s, background 0.3s;
+    position: relative; overflow: hidden;
+  }
+  .exp-card:hover { background: #0f1527; border-bottom-color: var(--gold); }
+  .exp-icon {
+    font-size: 2rem; margin-bottom: 1.5rem; display: block;
+    width: 60px; height: 60px; border: 1px solid rgba(201,146,42,0.3);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold); font-style: normal;
+    transition: border-color 0.3s;
+  }
+  .exp-card:hover .exp-icon { border-color: var(--gold); }
+  .exp-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem; font-weight: 700; color: var(--white);
+    margin-bottom: 0.75rem;
+  }
+  .exp-desc {
+    font-family: 'EB Garamond', serif;
+    font-size: 0.95rem; line-height: 1.7; color: rgba(245,240,232,0.6);
+    font-style: italic;
+  }
+  .exp-num {
+    position: absolute; top: 2rem; right: 2.5rem;
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem; font-weight: 900; color: rgba(201,146,42,0.08);
+    line-height: 1; pointer-events: none;
+  }
+
+  /* ===== CULTURE STRIP ===== */
+  #culture { background: var(--gold); padding: 5rem 6rem; }
+  #culture .section-label { color: var(--dark); }
+  #culture .section-label::before { background: var(--dark); }
+  #culture .section-title { color: var(--dark); }
+  #culture .section-body { color: rgba(10,14,26,0.7); }
+  .culture-cols {
+    display: grid; grid-template-columns: 1fr 1fr 1fr;
+    gap: 4rem; margin-top: 4rem;
+  }
+  .culture-item { border-top: 2px solid rgba(10,14,26,0.2); padding-top: 2rem; }
+  .culture-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem; font-weight: 900; color: var(--dark);
+    margin-bottom: 1rem;
+  }
+  .culture-item p {
+    font-family: 'EB Garamond', serif;
+    font-size: 1rem; line-height: 1.8; color: rgba(10,14,26,0.7);
+    font-style: italic;
+  }
+
+  /* ===== REGIONS DEEP DIVE ===== */
+  #regions { background: var(--dark); }
+  .regions-list { margin-top: 5rem; }
+  .region-row {
+    display: grid; grid-template-columns: 80px 1fr 2fr auto;
+    align-items: center; gap: 3rem;
+    padding: 2.5rem 0; border-top: 1px solid rgba(201,146,42,0.15);
+    cursor: pointer; transition: all 0.3s;
+  }
+  .region-row:last-child { border-bottom: 1px solid rgba(201,146,42,0.15); }
+  .region-row:hover { padding-left: 1rem; }
+  .region-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem; font-weight: 900; color: rgba(201,146,42,0.25);
+    text-align: center;
+  }
+  .region-row:hover .region-num { color: var(--gold-light); }
+  .region-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem; font-weight: 900; color: var(--white);
+    transition: color 0.3s;
+  }
+  .region-row:hover .region-name { color: var(--gold-light); }
+  .region-desc {
+    font-family: 'EB Garamond', serif;
+    font-size: 1rem; line-height: 1.7; color: rgba(245,240,232,0.55);
+    font-style: italic;
+  }
+  .region-tags { display: flex; flex-direction: column; gap: 6px; align-items: flex-end; }
+  .region-tag {
+    font-size: 0.6rem; letter-spacing: 2px; text-transform: uppercase;
+    border: 1px solid rgba(201,146,42,0.3); color: var(--gold);
+    padding: 3px 10px; font-weight: 700; white-space: nowrap;
+  }
+
+  /* ===== TANGO / FOOD SPREAD ===== */
+  .tango-food {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+    min-height: 600px;
+  }
+  .tf-panel {
+    padding: 5rem; display: flex; flex-direction: column;
+    justify-content: flex-end; position: relative; overflow: hidden;
+  }
+  .tf-panel.tango { background: #0f0818; }
+  .tf-panel.food { background: #1a0a04; }
+  .tf-accent {
+    position: absolute; top:0; left:0; right:0;
+    height: 4px;
+  }
+  .tf-panel.tango .tf-accent { background: linear-gradient(90deg, #6b1a6b, var(--gold), #6b1a6b); }
+  .tf-panel.food .tf-accent { background: linear-gradient(90deg, var(--rust), var(--gold), var(--rust)); }
+  .tf-label { font-size:0.65rem; letter-spacing:4px; text-transform:uppercase; color:var(--gold); font-weight:700; margin-bottom:1rem; }
+  .tf-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem; font-weight: 900; color: var(--white);
+    line-height: 1.1; margin-bottom: 1.5rem;
+  }
+  .tf-body {
+    font-family: 'EB Garamond', serif;
+    font-size: 1.05rem; line-height: 1.8; color: rgba(245,240,232,0.65);
+    font-style: italic; max-width: 380px;
+  }
+  .tf-list { list-style: none; margin-top: 2rem; display: flex; flex-direction: column; gap: 0.75rem; }
+  .tf-list li {
+    display: flex; align-items: center; gap: 0.75rem;
+    font-size: 0.82rem; letter-spacing: 1px; color: rgba(245,240,232,0.75);
+    font-weight: 600;
+  }
+  .tf-list li::before { content:''; display:block; width:20px; height:1px; background:var(--gold); flex-shrink:0; }
+
+  /* ===== SEASONS / WHEN TO GO ===== */
+  #seasons { background: #070b16; }
+  .seasons-grid {
+    display: grid; grid-template-columns: repeat(4,1fr); gap: 2px;
+    margin-top: 4rem; background: rgba(201,146,42,0.08);
+  }
+  .season-card {
+    padding: 3rem 2rem; background: #070b16; position: relative;
+    border-bottom: 3px solid transparent; transition: all 0.3s;
+  }
+  .season-card:hover { background: #0d1222; border-bottom-color: var(--gold); }
+  .season-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem; font-weight: 900; color: var(--white); margin-bottom: 0.5rem;
+  }
+  .season-months {
+    font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold); font-weight: 700; margin-bottom: 1.5rem;
+  }
+  .season-body {
+    font-family: 'EB Garamond', serif;
+    font-size: 0.95rem; line-height: 1.7; color: rgba(245,240,232,0.6); font-style: italic;
+  }
+  .season-highlights { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 6px; }
+  .season-hl {
+    font-size: 0.72rem; letter-spacing: 1px; color: rgba(245,240,232,0.7);
+    display: flex; align-items: center; gap: 8px;
+  }
+  .season-hl::before { content:'✦'; color: var(--gold); font-size: 0.55rem; }
+  .season-temp {
+    position: absolute; top: 2rem; right: 2rem;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem; font-weight: 900; color: rgba(201,146,42,0.15);
+    line-height: 1;
+  }
+
+  /* ===== PRACTICAL INFO ===== */
+  #practical { background: var(--dark); }
+  .practical-grid {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; margin-top: 4rem;
+  }
+  .prac-block { }
+  .prac-block h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem; font-weight: 700; color: var(--gold-light);
+    margin-bottom: 1.5rem; padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(201,146,42,0.2);
+    display: flex; align-items: center; gap: 0.75rem;
+  }
+  .prac-table { width:100%; border-collapse: collapse; }
+  .prac-table tr { border-bottom: 1px solid rgba(201,146,42,0.1); }
+  .prac-table td { padding: 0.8rem 0; font-size: 0.85rem; vertical-align: top; }
+  .prac-table td:first-child { color: rgba(245,240,232,0.5); font-size:0.7rem; letter-spacing:1px; text-transform:uppercase; width:40%; font-weight:600; }
+  .prac-table td:last-child { color: var(--cream); }
+
+  /* ===== PHOTO MOSAIC ===== */
+  .mosaic {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 300px 300px;
+    gap: 3px;
+  }
+  .mosaic-tile {
+    overflow: hidden; position: relative;
+  }
+  .mosaic-tile:nth-child(1) { grid-row: 1 / 3; }
+  .mosaic-bg {
+    width:100%; height:100%; background-size: cover; background-position: center;
+    transition: transform 0.6s ease;
+  }
+  .mosaic-tile:hover .mosaic-bg { transform: scale(1.05); }
+  .mosaic-tile:nth-child(1) .mosaic-bg { background: linear-gradient(135deg, #1a3d1a, #3d7a3d, #6ab06a); }
+  .mosaic-tile:nth-child(2) .mosaic-bg { background: linear-gradient(135deg, #0d0d2b, #2a2a7c, #5a5ab0); }
+  .mosaic-tile:nth-child(3) .mosaic-bg { background: linear-gradient(135deg, #2b1a0d, #6e3f1a, #b07040); }
+  .mosaic-tile:nth-child(4) .mosaic-bg { background: linear-gradient(135deg, #0d1e2b, #1e4e6e, #3a8ab0); }
+  .mosaic-tile:nth-child(5) .mosaic-bg { background: linear-gradient(135deg, #2b0d0d, #7c2a2a, #c05050); }
+  .mosaic-caption {
+    position: absolute; bottom:0; left:0; right:0;
+    padding: 1.5rem 2rem; background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    font-family: 'EB Garamond', serif; font-style:italic;
+    font-size: 0.9rem; color: rgba(245,240,232,0.8);
+  }
+
+  /* ===== ITINERARY BUILDER ===== */
+  #itinerary { background: #060910; }
+  .itin-tabs { display: flex; border-bottom: 1px solid rgba(201,146,42,0.2); margin-bottom: 3rem; gap: 0; }
+  .itin-tab {
+    padding: 1rem 2rem; font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase;
+    font-weight: 700; cursor: pointer; color: rgba(245,240,232,0.4);
+    border-bottom: 2px solid transparent; margin-bottom: -1px;
+    transition: all 0.3s; background: none; border-top:none; border-left:none; border-right:none;
+    font-family: 'Josefin Sans', sans-serif;
+  }
+  .itin-tab.active { color: var(--gold-light); border-bottom-color: var(--gold-light); }
+  .itin-tab:hover:not(.active) { color: rgba(245,240,232,0.7); }
+  .itin-panel { display: none; }
+  .itin-panel.active { display: grid; grid-template-columns: 1fr 2fr; gap: 4rem; }
+  .itin-days { display: flex; flex-direction: column; gap: 0; }
+  .itin-day {
+    padding: 1.5rem 0; border-bottom: 1px solid rgba(201,146,42,0.1);
+    cursor: pointer; transition: all 0.3s;
+  }
+  .itin-day.active .itin-day-num { color: var(--gold); }
+  .itin-day.active .itin-day-title { color: var(--gold-light); }
+  .itin-day-num {
+    font-size: 0.6rem; letter-spacing: 3px; text-transform: uppercase;
+    color: rgba(245,240,232,0.35); font-weight: 700; margin-bottom: 0.3rem;
+    transition: color 0.3s;
+  }
+  .itin-day-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem; font-weight: 700; color: rgba(245,240,232,0.7);
+    transition: color 0.3s;
+  }
+  .itin-detail { border-left: 2px solid rgba(201,146,42,0.2); padding-left: 3rem; }
+  .itin-detail-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem; font-weight: 900; color: var(--white); margin-bottom: 0.5rem;
+  }
+  .itin-detail-tag {
+    font-size: 0.62rem; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--gold); font-weight: 700; margin-bottom: 2rem; display: block;
+  }
+  .itin-detail-body {
+    font-family: 'EB Garamond', serif;
+    font-size: 1.05rem; line-height: 1.8; color: rgba(245,240,232,0.7);
+    font-style: italic; margin-bottom: 2.5rem;
+  }
+  .itin-activities { display: flex; flex-direction: column; gap: 1rem; }
+  .itin-act {
+    display: flex; align-items: center; gap: 1.5rem;
+    padding: 1rem 1.5rem; background: rgba(201,146,42,0.05);
+    border: 1px solid rgba(201,146,42,0.1);
+  }
+  .itin-act-time {
+    font-size: 0.65rem; letter-spacing: 1px; text-transform: uppercase;
+    color: var(--gold); font-weight: 700; min-width: 70px;
+  }
+  .itin-act-name { font-size: 0.85rem; font-weight: 600; color: var(--cream); }
+  .itin-act-note {
+    font-family: 'EB Garamond', serif;
+    font-size: 0.82rem; color: rgba(245,240,232,0.5); font-style: italic; margin-left: auto;
+  }
+
+  /* ===== HOTELS ===== */
+  #hotels { background: var(--dark); }
+  .hotels-scroll {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
+    margin-top: 4rem; background: rgba(201,146,42,0.08);
+  }
+  .hotel-card {
+    background: var(--dark); padding: 2.5rem;
+    transition: background 0.3s; cursor: pointer;
+  }
+  .hotel-card:hover { background: #0d1222; }
+  .hotel-tier {
+    font-size: 0.6rem; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold); font-weight: 700; margin-bottom: 1rem;
+  }
+  .hotel-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem; font-weight: 900; color: var(--white); margin-bottom: 0.3rem;
+  }
+  .hotel-location {
+    font-size: 0.75rem; letter-spacing: 1px; color: rgba(245,240,232,0.45);
+    margin-bottom: 1.5rem; font-weight: 600;
+  }
+  .hotel-desc {
+    font-family: 'EB Garamond', serif;
+    font-size: 0.95rem; line-height: 1.7; color: rgba(245,240,232,0.6);
+    font-style: italic; margin-bottom: 2rem;
+  }
+  .hotel-features { display: flex; flex-wrap: wrap; gap: 6px; }
+  .hotel-feat {
+    font-size: 0.58rem; letter-spacing: 1px; text-transform: uppercase;
+    border: 1px solid rgba(201,146,42,0.25); color: rgba(245,240,232,0.55);
+    padding: 4px 10px; font-weight: 700;
+  }
+  .hotel-price {
+    margin-top: 1.5rem; padding-top: 1.5rem;
+    border-top: 1px solid rgba(201,146,42,0.1);
+    display: flex; align-items: baseline; gap: 4px;
+  }
+  .hotel-price-from { font-size: 0.6rem; color: rgba(245,240,232,0.4); letter-spacing:1px; text-transform:uppercase; font-weight:600; }
+  .hotel-price-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem; font-weight: 900; color: var(--gold-light);
+  }
+  .hotel-price-per { font-size: 0.65rem; color: rgba(245,240,232,0.4); letter-spacing:1px; }
+
+  /* ===== WILDLIFE ===== */
+  #wildlife { background: #080c12; overflow: hidden; }
+  .wildlife-grid { display: grid; grid-template-columns: repeat(6,1fr); gap: 2px; margin-top: 4rem; }
+  .wildlife-item {
+    aspect-ratio: 2/3; position: relative; overflow: hidden;
+    cursor: pointer;
+  }
+  .wildlife-bg {
+    position: absolute; inset:0; background-size: cover; background-position: center;
+    transition: transform 0.5s ease;
+  }
+  .wildlife-item:hover .wildlife-bg { transform: scale(1.1); }
+  .wildlife-item:nth-child(1) .wildlife-bg { background: linear-gradient(to bottom, #0d2b0d, #2a6a2a, #1a4a1a); }
+  .wildlife-item:nth-child(2) .wildlife-bg { background: linear-gradient(to bottom, #0d1a2b, #2a4a6a, #1a3a5a); }
+  .wildlife-item:nth-child(3) .wildlife-bg { background: linear-gradient(to bottom, #2b1a0d, #6a4a2a, #4a2a0d); }
+  .wildlife-item:nth-child(4) .wildlife-bg { background: linear-gradient(to bottom, #0d0d2b, #2a2a6a, #1a1a4a); }
+  .wildlife-item:nth-child(5) .wildlife-bg { background: linear-gradient(to bottom, #1a2b0d, #4a6a2a, #2a4a1a); }
+  .wildlife-item:nth-child(6) .wildlife-bg { background: linear-gradient(to bottom, #2b0d0d, #6a2a2a, #4a1a1a); }
+  .wildlife-overlay {
+    position: absolute; inset:0;
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 60%);
+  }
+  .wildlife-name {
+    position: absolute; bottom:0; left:0; right:0;
+    padding: 1.5rem 1.2rem;
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem; font-weight: 700; color: var(--white);
+    line-height: 1.2;
+  }
+  .wildlife-sci {
+    font-family: 'EB Garamond', serif;
+    font-size: 0.78rem; color: rgba(245,240,232,0.5); font-style:italic;
+    margin-top: 3px; display: block;
+  }
+
+  /* ===== TESTIMONIALS ===== */
+  #reviews { background: var(--dark); }
+  .reviews-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 2px; margin-top: 4rem; background: rgba(201,146,42,0.08); }
+  .review-card { background: var(--dark); padding: 3rem; transition: background 0.3s; }
+  .review-card:hover { background: #0d1222; }
+  .review-stars { color: var(--gold); font-size: 0.75rem; letter-spacing: 3px; margin-bottom: 1.5rem; }
+  .review-quote {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem; font-style: italic; color: rgba(245,240,232,0.85);
+    line-height: 1.7; margin-bottom: 2rem;
+  }
+  .review-quote::before { content: '"'; font-size: 3rem; color: rgba(201,146,42,0.3); line-height:0; vertical-align: -0.5rem; margin-right: 4px; }
+  .review-author { display: flex; align-items: center; gap: 1rem; }
+  .review-avatar {
+    width: 44px; height: 44px; border-radius: 50%;
+    border: 2px solid rgba(201,146,42,0.3);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 900;
+    color: var(--gold);
+  }
+  .review-name { font-size: 0.8rem; font-weight: 700; color: var(--cream); letter-spacing: 1px; }
+  .review-from { font-size: 0.65rem; color: rgba(245,240,232,0.4); text-transform: uppercase; letter-spacing: 1px; }
+
+  /* ===== CTA BANNER ===== */
+  .cta-banner {
+    background: var(--gold);
+    padding: 8rem 6rem;
+    display: grid; grid-template-columns: 1fr auto; gap: 4rem; align-items: center;
+    position: relative; overflow: hidden;
+  }
+  .cta-banner::before {
+    content: 'ARGENTINA';
+    position: absolute; right: -2rem; top: 50%; transform: translateY(-50%);
+    font-family: 'Playfair Display', serif;
+    font-size: 16rem; font-weight: 900; color: rgba(10,14,26,0.06);
+    white-space: nowrap; pointer-events: none; letter-spacing: -5px;
+  }
+  .cta-banner .section-label { color: var(--dark); }
+  .cta-banner .section-label::before { background: var(--dark); }
+  .cta-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 4vw, 4rem);
+    font-weight: 900; color: var(--dark); line-height: 1.1;
+    margin-bottom: 1rem;
+  }
+  .cta-sub {
+    font-family: 'EB Garamond', serif;
+    font-size: 1.1rem; color: rgba(10,14,26,0.65); font-style: italic;
+  }
+  .cta-actions { display: flex; flex-direction: column; gap: 1rem; align-items: center; }
+  .btn-dark {
+    background: var(--dark); color: var(--gold);
+    padding: 18px 44px; font-family: 'Josefin Sans', sans-serif;
+    font-size: 0.75rem; letter-spacing: 3px; text-transform: uppercase; font-weight: 700;
+    text-decoration: none; transition: all 0.3s; display: inline-block; white-space: nowrap;
+  }
+  .btn-dark:hover { background: #1a2040; }
+  .cta-note { font-size: 0.62rem; letter-spacing: 1px; color: rgba(10,14,26,0.5); text-align: center; }
+
+  /* ===== FOOTER ===== */
+  footer {
+    background: #030508; padding: 5rem 6rem 3rem;
+    border-top: 1px solid rgba(201,146,42,0.15);
+  }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 4rem; margin-bottom: 4rem; }
+  .footer-brand .nav-logo { display: block; margin-bottom: 1.5rem; font-size: 1.6rem; }
+  .footer-tagline {
+    font-family: 'EB Garamond', serif;
+    font-size: 0.95rem; line-height: 1.7; color: rgba(245,240,232,0.45);
+    font-style: italic; max-width: 300px;
+  }
+  .footer-col h4 {
+    font-size: 0.65rem; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold); font-weight: 700; margin-bottom: 1.5rem;
+  }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.75rem; }
+  .footer-col ul li a {
+    text-decoration: none; font-size: 0.82rem; color: rgba(245,240,232,0.5);
+    transition: color 0.3s; font-weight: 600; letter-spacing: 0.5px;
+  }
+  .footer-col ul li a:hover { color: var(--gold-light); }
+  .footer-bottom {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 2rem; border-top: 1px solid rgba(201,146,42,0.1);
+  }
+  .footer-copy { font-size: 0.7rem; color: rgba(245,240,232,0.25); letter-spacing: 1px; }
+  .footer-legal { display: flex; gap: 2rem; }
+  .footer-legal a { font-size: 0.7rem; color: rgba(245,240,232,0.25); text-decoration: none; letter-spacing: 1px; }
+  .footer-legal a:hover { color: var(--gold); }
+
+  /* ===== VISUAL ILLUSTRATIONS ===== */
+  /* Mountain silhouette for Patagonia card */
+  .dest-card:nth-child(1) .dest-bg::after {
+    content:''; position:absolute; bottom:0; left:0; right:0;
+    height: 200px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 200'%3E%3Cpolygon points='0,200 100,60 200,120 350,20 500,90 650,30 750,100 800,70 800,200' fill='%23081508' opacity='0.6'/%3E%3C/svg%3E") center bottom / cover no-repeat;
+  }
+
+  /* Responsive tweaks */
+  @media (max-width: 1200px) {
+    nav { padding: 0 2rem; }
+    .nav-links { gap: 1.5rem; }
+    section { padding: 5rem 3rem; }
+    .hero-content { padding: 0 3rem; }
+    .hero-scroll { left: 3rem; }
+    .hero-stat-strip { display: none; }
+    .destinations-grid { grid-template-columns: repeat(2,1fr); }
+    .dest-card:nth-child(1) { grid-column: 1 / 3; }
+    .dest-card:nth-child(4) { grid-column: 1 / 3; }
+    .exp-grid { grid-template-columns: repeat(2,1fr); }
+    .culture-cols { grid-template-columns: 1fr 1fr; }
+    .regions-list .region-row { grid-template-columns: 60px 1fr 1fr; }
+    .regions-list .region-row .region-tags { display: none; }
+    .tango-food { grid-template-columns: 1fr; }
+    .seasons-grid { grid-template-columns: repeat(2,1fr); }
+    .practical-grid { grid-template-columns: 1fr; }
+    .mosaic { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+    .mosaic-tile:nth-child(1) { grid-row: 1; grid-column: 1/3; height: 300px; }
+    .wildlife-grid { grid-template-columns: repeat(3,1fr); }
+    .reviews-grid { grid-template-columns: 1fr 1fr; }
+    .hotels-scroll { grid-template-columns: 1fr 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+    .cta-banner { grid-template-columns: 1fr; text-align: center; }
+    .cta-banner .section-label { justify-content: center; }
+    .cta-actions { flex-direction: row; }
+    .itin-panel.active { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Visit<span>Argentina</span></a>
+  <ul class="nav-links">
+    <li><a href="#destinations">Destinations</a></li>
+    <li><a href="#experiences">Experiences</a></li>
+    <li><a href="#culture">Culture</a></li>
+    <li><a href="#regions">Regions</a></li>
+    <li><a href="#itinerary">Itineraries</a></li>
+    <li><a href="#hotels">Hotels</a></li>
+    <li><a href="#practical">Plan</a></li>
+  </ul>
+  <a href="#plan" class="nav-cta">Start Planning</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">South America's Crown Jewel</div>
+    <h1 class="hero-title">
+      The Edge of<br>
+      <em>the World</em>
+    </h1>
+    <p class="hero-subtitle">From the volcanic peaks of Patagonia to the sultry streets of Buenos Aires — Argentina is a country that rewrites your understanding of beauty, passion, and wild places.</p>
+    <div class="hero-actions">
+      <a href="#destinations" class="btn-primary">Explore Destinations</a>
+      <a href="#itinerary" class="btn-ghost">View Itineraries</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    Scroll to discover
+  </div>
+  <div class="hero-stat-strip">
+    <div class="hero-stat">
+      <span class="hero-stat-num">23</span>
+      <span class="hero-stat-lbl">Provinces</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">2.7M</span>
+      <span class="hero-stat-lbl">km² of land</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">40+</span>
+      <span class="hero-stat-lbl">UNESCO Sites</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">5</span>
+      <span class="hero-stat-lbl">Climate zones</span>
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<div class="divider"></div>
+<section id="destinations">
+  <div class="dest-intro">
+    <div class="section-label">Where to Go</div>
+    <h2 class="section-title">Argentina's Most <em>Iconic</em> Places</h2>
+    <p class="section-body">A land of staggering contrasts — ancient glaciers, dense jungles, arid deserts, and the most cosmopolitan city in the hemisphere. Each corner tells a different story.</p>
+  </div>
+  <div class="destinations-grid">
+    <div class="dest-card">
+      <div class="dest-bg"></div>
+      <div class="dest-overlay"></div>
+      <div class="dest-arrow">→</div>
+      <div class="dest-content">
+        <div class="dest-tag">Must See</div>
+        <div class="dest-name">Patagonia</div>
+        <p class="dest-desc">The world's end — jagged granite spires of Torres del Paine, boundless steppe, and glaciers calving into the turquoise waters of Lago Argentino.</p>
+      </div>
+    </div>
+    <div class="dest-card">
+      <div class="dest-bg"></div>
+      <div class="dest-overlay"></div>
+      <div class="dest-arrow">→</div>
+      <div class="dest-content">
+        <div class="dest-tag">Cultural Capital</div>
+        <div class="dest-name">Buenos Aires</div>
+        <p class="dest-desc">The Paris of South America. Belle Époque boulevards, feverish football, late-night milongas, and the finest steak you'll ever eat.</p>
+      </div>
+    </div>
+    <div class="dest-card">
+      <div class="dest-bg"></div>
+      <div class="dest-overlay"></div>
+      <div class="dest-arrow">→</div>
+      <div class="dest-content">
+        <div class="dest-tag">Wine Country</div>
+        <div class="dest-name">Mendoza</div>
+        <p class="dest-desc">At the foot of the Andes, sun-drenched vineyards produce Malbecs of mythic reputation. A city of plazas, acequia canals, and world-class cuisine.</p>
+      </div>
+    </div>
+    <div class="dest-card">
+      <div class="dest-bg"></div>
+      <div class="dest-overlay"></div>
+      <div class="dest-arrow">→</div>
+      <div class="dest-content">
+        <div class="dest-tag">Natural Wonder</div>
+        <div class="dest-name">Iguazú Falls</div>
+        <p class="dest-desc">Nearly three kilometres of thundering water. Eleanor Roosevelt reportedly wept upon first sight: "Poor Niagara." One of nature's most humbling spectacles.</p>
+      </div>
+    </div>
+    <div class="dest-card">
+      <div class="dest-bg"></div>
+      <div class="dest-overlay"></div>
+      <div class="dest-arrow">→</div>
+      <div class="dest-content">
+        <div class="dest-tag">Colonial Gem</div>
+        <div class="dest-name">Salta & the North</div>
+        <p class="dest-desc">Terracotta churches, carnivalesque markets, and the train to the clouds — Argentina's colonial heart pulsing in the Andean highlands.</p>
+      </div>
+    </div>
+    <div class="dest-card">
+      <div class="dest-bg"></div>
+      <div class="dest-overlay"></div>
+      <div class="dest-arrow">→</div>
+      <div class="dest-content">
+        <div class="dest-tag">Peninsula</div>
+        <div class="dest-name">Valdes Peninsula</div>
+        <p class="dest-desc">UNESCO-listed wildlife sanctuary: right whales breach offshore, Magellan penguins shuffle across the pebble beaches, orcas patrol the kelp forests.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCES -->
+<div class="divider"></div>
+<section id="experiences">
+  <div class="exp-header">
+    <div>
+      <div class="section-label">Things to Do</div>
+      <h2 class="section-title">Unforgettable <em>Experiences</em></h2>
+    </div>
+    <p class="section-body" style="max-width:300px; font-size:1rem;">Every traveller finds a different Argentina — adventurer, gastronome, dancer, naturalist, or philosopher.</p>
+  </div>
+  <div class="exp-grid">
+    <div class="exp-card">
+      <div class="exp-icon">🏔</div>
+      <div class="exp-name">Trekking & Mountaineering</div>
+      <p class="exp-desc">Hike the W Circuit, summit Aconcagua — at 6,961 m the highest peak outside Asia — or walk among the icefields of Los Glaciares National Park.</p>
+      <div class="exp-num">01</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon">🍷</div>
+      <div class="exp-name">Wine & Gastronomy</div>
+      <p class="exp-desc">Mendoza's Malbec, Patagonian lamb asado, Córdoba's empanadas, and a capital city restaurant scene rivalling any in the world.</p>
+      <div class="exp-num">02</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon">💃</div>
+      <div class="exp-name">Tango & Nightlife</div>
+      <p class="exp-desc">Buenos Aires invented modern nightlife. Take a lesson in San Telmo, attend a milonga in Palermo, then watch dawn colour the Río de la Plata.</p>
+      <div class="exp-num">03</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon">🐋</div>
+      <div class="exp-name">Wildlife & Whale Watching</div>
+      <p class="exp-desc">Southern right whales at Valdés, Andean condors over the Quebrada, capybaras in the Iberá wetlands. Argentina is one of the world's premier wildlife destinations.</p>
+      <div class="exp-num">04</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon">⛷</div>
+      <div class="exp-name">Ski & Snow Sports</div>
+      <p class="exp-desc">Bariloche's Cerro Catedral, Las Leñas, and the Valle de las Leñas offer world-class pistes framed by Andean panoramas that steal the breath.</p>
+      <div class="exp-num">05</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon">🏇</div>
+      <div class="exp-name">Polo & Gaucho Culture</div>
+      <p class="exp-desc">Argentina produces the finest polo players on earth. Estancia stays, gaucho demonstrations at sunset, and the thundering Drama of the Pampas.</p>
+      <div class="exp-num">06</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon">🛶</div>
+      <div class="exp-name">Patagonian Kayaking</div>
+      <p class="exp-desc">Paddle among ice floes, through granite fjords, and beneath waterfalls in one of the planet's last true wildernesses. Multi-day routes for the bold.</p>
+      <div class="exp-num">07</div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon">🎨</div>
+      <div class="exp-name">Art, Architecture & Culture</div>
+      <p class="exp-desc">MALBA, the Colón Theatre, La Boca's cobbled lanes, and a literary culture that produced Borges, Cortázar, and Puig. Argentina nourishes the mind.</p>
+      <div class="exp-num">08</div>
+    </div>
+  </div>
+</section>
+
+<!-- CULTURE STRIP -->
+<section id="culture">
+  <div class="section-label">Soul of the Nation</div>
+  <h2 class="section-title">Culture, Passion & <em>Identity</em></h2>
+  <p class="section-body">Argentina's culture is a heady cocktail of European heritage, indigenous roots, and the fierce criollo spirit forged on the Pampas.</p>
+  <div class="culture-cols">
+    <div class="culture-item">
+      <h3>Fútbol: A Religion</h3>
+      <p>No visitor escapes the fervour. La Bombonera vibrates. Maradona is a saint. Messi is a deity. A match-day Buenos Aires is an anthropological wonder — the entire city rises, falls, and breathes as one. Wear your colours, lose your voice, and understand Argentina.</p>
+    </div>
+    <div class="culture-item">
+      <h3>The Gaucho Tradition</h3>
+      <p>The Argentine cowboy — leather-vested, silver-spurred, mate-drinking — is not a museum piece. On the Pampas and in Patagonia, gauchos still work the land with a fierce independence that is the country's founding myth. Estancias offer a window into this world of horsemanship, asado, and folklore music.</p>
+    </div>
+    <div class="culture-item">
+      <h3>Literature & Thought</h3>
+      <p>Argentina punches far above its weight in letters. Jorge Luis Borges reimagined what prose could do. Ricardo Piglia dissected political trauma. Manuel Puig exploded form. The Buenos Aires café is still a place of intellectual pilgrimage — writers, psychoanalysts, and philosophers still hold court over cortados.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO MOSAIC -->
+<div class="mosaic">
+  <div class="mosaic-tile">
+    <div class="mosaic-bg"></div>
+    <div class="mosaic-caption">Perito Moreno Glacier, El Calafate</div>
+  </div>
+  <div class="mosaic-tile">
+    <div class="mosaic-bg"></div>
+    <div class="mosaic-caption">Night sky over the Pampas</div>
+  </div>
+  <div class="mosaic-tile">
+    <div class="mosaic-bg"></div>
+    <div class="mosaic-caption">Asado at sunset, Mendoza</div>
+  </div>
+  <div class="mosaic-tile">
+    <div class="mosaic-bg"></div>
+    <div class="mosaic-caption">Glaciar Upsala, Lago Argentino</div>
+  </div>
+  <div class="mosaic-tile">
+    <div class="mosaic-bg"></div>
+    <div class="mosaic-caption">La Bombonera, Buenos Aires</div>
+  </div>
+</div>
+
+<!-- REGIONS DEEP DIVE -->
+<section id="regions">
+  <div class="section-label">The Geography</div>
+  <h2 class="section-title">Eight Distinct <em>Regions</em></h2>
+  <p class="section-body">Argentina spans 3,700 km from the sub-tropical north to the Antarctic fringes. No two regions share a climate, cuisine, or character.</p>
+  <div class="regions-list">
+    <div class="region-row">
+      <div class="region-num">01</div>
+      <div class="region-name">Patagonia</div>
+      <div class="region-desc">Windswept plateaus, glaciers calving into milky lakes, and the Fitz Roy massif — a magnet for trekkers, climbers, and those who crave a genuine edge-of-the-world feeling.</div>
+      <div class="region-tags">
+        <div class="region-tag">Trekking</div>
+        <div class="region-tag">Glaciers</div>
+        <div class="region-tag">Wildlife</div>
+      </div>
+    </div>
+    <div class="region-row">
+      <div class="region-num">02</div>
+      <div class="region-name">Buenos Aires Province</div>
+      <div class="region-desc">The beating heart of the nation — the cosmopolitan capital, the Pampas grasslands rolling to the horizon, and the Atlantic beach resort of Mar del Plata.</div>
+      <div class="region-tags">
+        <div class="region-tag">Culture</div>
+        <div class="region-tag">Beaches</div>
+        <div class="region-tag">Nightlife</div>
+      </div>
+    </div>
+    <div class="region-row">
+      <div class="region-num">03</div>
+      <div class="region-name">Cuyo & Wine Country</div>
+      <div class="region-desc">Mendoza and San Juan at the base of the Andes: 1,500 wineries, white-water rafting on glacial rivers, and the white volcanic cone of Volcán Tupungato.</div>
+      <div class="region-tags">
+        <div class="region-tag">Wine</div>
+        <div class="region-tag">Andes</div>
+        <div class="region-tag">Adventure</div>
+      </div>
+    </div>
+    <div class="region-row">
+      <div class="region-num">04</div>
+      <div class="region-name">Northwest (NOA)</div>
+      <div class="region-desc">The Quebrada de Humahuaca, a 10,000-year-old trading route in the Andes, now a UNESCO World Heritage Site. Salta's colonial grandeur. Jujuy's salt flats and coloured hills.</div>
+      <div class="region-tags">
+        <div class="region-tag">Colonial</div>
+        <div class="region-tag">Andean</div>
+        <div class="region-tag">History</div>
+      </div>
+    </div>
+    <div class="region-row">
+      <div class="region-num">05</div>
+      <div class="region-name">Mesopotamia & Iguazú</div>
+      <div class="region-desc">Where Argentina, Brazil and Paraguay converge — the thundering cataracts of Iguazú, the subtropical Jesuit ruins, and the Iberá wetlands teeming with caimans and capybaras.</div>
+      <div class="region-tags">
+        <div class="region-tag">Waterfalls</div>
+        <div class="region-tag">Jungle</div>
+        <div class="region-tag">Wildlife</div>
+      </div>
+    </div>
+    <div class="region-row">
+      <div class="region-num">06</div>
+      <div class="region-name">Lake District</div>
+      <div class="region-desc">Bariloche: alpine chocolate shops, stunning Nahuel Huapi National Park, and seven rivers of legendary fly-fishing. An Argentina that might convince you you're in Switzerland.</div>
+      <div class="region-tags">
+        <div class="region-tag">Lakes</div>
+        <div class="region-tag">Skiing</div>
+        <div class="region-tag">Fishing</div>
+      </div>
+    </div>
+    <div class="region-row">
+      <div class="region-num">07</div>
+      <div class="region-name">Atlantic Patagonia</div>
+      <div class="region-desc">The Valdés Peninsula with its southern right whales and orca hunts. Punta Tombo, the world's largest colony of Magellanic penguins. Raw, elemental beauty.</div>
+      <div class="region-tags">
+        <div class="region-tag">Whales</div>
+        <div class="region-tag">Penguins</div>
+        <div class="region-tag">Steppe</div>
+      </div>
+    </div>
+    <div class="region-row">
+      <div class="region-num">08</div>
+      <div class="region-name">Tierra del Fuego</div>
+      <div class="region-desc">The southernmost city on earth, Ushuaia, gateway to Antarctica. The Beagle Channel where Darwin sailed. Lenga beech forests bleeding red in autumn. The end of the road.</div>
+      <div class="region-tags">
+        <div class="region-tag">End of World</div>
+        <div class="region-tag">Antarctica</div>
+        <div class="region-tag">Darwin</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TANGO & FOOD -->
+<div class="tango-food">
+  <div class="tf-panel tango">
+    <div class="tf-accent"></div>
+    <div class="tf-label">Buenos Aires After Dark</div>
+    <div class="tf-title">The Tango<br>Never Sleeps</div>
+    <p class="tf-body">Born in the conventillos of La Boca, the tango is Argentina's most elemental expression — a conversation between two bodies about desire, loss, and the negotiation of power. Buenos Aires has over 500 milongas.</p>
+    <ul class="tf-list">
+      <li>El Viejo Almacén — oldest milonga, San Telmo</li>
+      <li>La Viruta — Palermo, open until 7am on weekends</li>
+      <li>Salón Canning — traditional orquesta típica nights</li>
+      <li>Confitería Ideal — 1912 ballroom, ghostly grandeur</li>
+      <li>Tango show at Café de los Angelitos</li>
+    </ul>
+  </div>
+  <div class="tf-panel food">
+    <div class="tf-accent"></div>
+    <div class="tf-label">Argentine Cuisine</div>
+    <div class="tf-title">The Art of<br>the Asado</div>
+    <p class="tf-body">Argentine food is a love language. The asado — a ritual of fire, patience, and conversation — is the country's highest cultural expression. But there's also a world of empanadas, locro stew, and dulce de leche to explore.</p>
+    <ul class="tf-list">
+      <li>Asado — slow-grilled beef over quebracho wood</li>
+      <li>Empanadas — salteñas vs tucumanas: the eternal debate</li>
+      <li>Provoleta — grilled provolone with oregano and chimichurri</li>
+      <li>Locro — Andean stew for cold winter nights</li>
+      <li>Alfajores & dulce de leche — the national confection</li>
+    </ul>
+  </div>
+</div>
+
+<!-- SEASONS -->
+<section id="seasons">
+  <div class="section-label">When to Visit</div>
+  <h2 class="section-title">Choose Your <em>Season</em></h2>
+  <p class="section-body">Argentina's size means the seasons behave differently across the country. Patagonia peaks in Austral summer; ski resorts shine in winter; Buenos Aires is glorious year-round.</p>
+  <div class="seasons-grid">
+    <div class="season-card">
+      <div class="season-temp">S</div>
+      <div class="season-name">Spring</div>
+      <div class="season-months">September — November</div>
+      <p class="season-body">Buenos Aires blooms with jacaranda. Mendoza's vineyards flush green. Patagonia's trails begin to open. Wildlife in the Peninsula Valdés calves and courts.</p>
+      <div class="season-highlights">
+        <div class="season-hl">Whale watching at peak (Sept–Oct)</div>
+        <div class="season-hl">Vendimia harvest festivals, Mendoza</div>
+        <div class="season-hl">Fewer crowds, lower prices</div>
+        <div class="season-hl">Wildflowers on the steppe</div>
+      </div>
+    </div>
+    <div class="season-card">
+      <div class="season-temp">V</div>
+      <div class="season-name">Summer</div>
+      <div class="season-months">December — February</div>
+      <p class="season-body">The Austral summer. Peak season in Patagonia — long days for trekking, glaciers accessible, whale pups learning to swim. Buenos Aires is hot and many portenos flee to the coast.</p>
+      <div class="season-highlights">
+        <div class="season-hl">W Circuit & Torres del Paine open</div>
+        <div class="season-hl">Penguin colonies active (Jan–Feb)</div>
+        <div class="season-hl">Iguazú at full flow</div>
+        <div class="season-hl">Mar del Plata and beach season</div>
+      </div>
+    </div>
+    <div class="season-card">
+      <div class="season-temp">O</div>
+      <div class="season-name">Autumn</div>
+      <div class="season-months">March — May</div>
+      <p class="season-body">The most beautiful season. Patagonian lenga beeches turn crimson and gold. Mendoza's harvest season fills the air with must. Buenos Aires returns to brilliant life.</p>
+      <div class="season-highlights">
+        <div class="season-hl">Autumn foliage in Patagonia (Apr)</div>
+        <div class="season-hl">Wine harvest festivals</div>
+        <div class="season-hl">Best light for photography</div>
+        <div class="season-hl">Shoulder season prices</div>
+      </div>
+    </div>
+    <div class="season-card">
+      <div class="season-temp">I</div>
+      <div class="season-name">Winter</div>
+      <div class="season-months">June — August</div>
+      <p class="season-body">The ski season in Bariloche, Las Leñas, and Mendoza. Ushuaia in the snow feels like the edge of the universe. Buenos Aires is crisp and perfect for café culture and museum-going.</p>
+      <div class="season-highlights">
+        <div class="season-hl">Cerro Catedral — Southern Hemisphere's largest ski resort</div>
+        <div class="season-hl">Ushuaia snow season (June–Aug)</div>
+        <div class="season-hl">Antarctica expeditions depart</div>
+        <div class="season-hl">Tango season in full swing</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ITINERARY -->
+<section id="itinerary">
+  <div class="section-label">Suggested Routes</div>
+  <h2 class="section-title">Curated <em>Itineraries</em></h2>
+  <p class="section-body">Whether you have 10 days or three months, these routes will show you the Argentina that matters.</p>
+
+  <div class="itin-tabs" style="margin-top: 3rem;">
+    <button class="itin-tab active" onclick="switchItin(0)">10 Days: Classic</button>
+    <button class="itin-tab" onclick="switchItin(1)">14 Days: Patagonia Deep</button>
+    <button class="itin-tab" onclick="switchItin(2)">21 Days: Grand Tour</button>
+  </div>
+
+  <div class="itin-panel active" id="itin-0">
+    <div class="itin-days">
+      <div class="itin-day active" onclick="switchDay(this, 'itin0-d1')">
+        <div class="itin-day-num">Day 1–3</div>
+        <div class="itin-day-title">Buenos Aires</div>
+      </div>
+      <div class="itin-day" onclick="switchDay(this, 'itin0-d2')">
+        <div class="itin-day-num">Day 4–5</div>
+        <div class="itin-day-title">Iguazú Falls</div>
+      </div>
+      <div class="itin-day" onclick="switchDay(this, 'itin0-d3')">
+        <div class="itin-day-num">Day 6–7</div>
+        <div class="itin-day-title">Mendoza</div>
+      </div>
+      <div class="itin-day" onclick="switchDay(this, 'itin0-d4')">
+        <div class="itin-day-num">Day 8–10</div>
+        <div class="itin-day-title">Bariloche</div>
+      </div>
+    </div>
+    <div class="itin-detail" id="itin0-d1">
+      <div class="itin-detail-title">Buenos Aires</div>
+      <span class="itin-detail-tag">Days 1–3 · Cultural Immersion</span>
+      <p class="itin-detail-body">Arrive into Ministro Pistarini, take the Metrobus to your hotel in Palermo. Spend three days navigating the city's distinct barrios — the painted houses of La Boca, the antique markets of San Telmo, the boutiques of Palermo Soho, and the grand boulevards of Recoleta. Attend a milonga on your final night.</p>
+      <div class="itin-activities">
+        <div class="itin-act"><span class="itin-act-time">Morning</span><span class="itin-act-name">MALBA Museum, Palermo</span><span class="itin-act-note">Allow 2–3 hrs</span></div>
+        <div class="itin-act"><span class="itin-act-time">Afternoon</span><span class="itin-act-name">San Telmo Market & La Boca</span><span class="itin-act-note">Walking tour</span></div>
+        <div class="itin-act"><span class="itin-act-time">Evening</span><span class="itin-act-name">Asado dinner in Palermo</span><span class="itin-act-note">Don Julio recommended</span></div>
+        <div class="itin-act"><span class="itin-act-time">Night</span><span class="itin-act-name">Milonga at La Viruta</span><span class="itin-act-note">Starts at midnight</span></div>
+      </div>
+    </div>
+    <div class="itin-detail" id="itin0-d2" style="display:none;">
+      <div class="itin-detail-title">Iguazú Falls</div>
+      <span class="itin-detail-tag">Days 4–5 · Natural Wonder</span>
+      <p class="itin-detail-body">Fly to Puerto Iguazú (1.5 hrs). The Argentine side of the falls is far superior — it places you inside the cascade system, walking on catwalks above the Garganta del Diablo (Devil's Throat). On day two, cross into Brazil for the panoramic view of the full 2.7 km curtain of water.</p>
+      <div class="itin-activities">
+        <div class="itin-act"><span class="itin-act-time">Day 4</span><span class="itin-act-name">Argentine side, upper & lower circuits</span><span class="itin-act-note">Full day</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 5 AM</span><span class="itin-act-name">Brazilian side panoramic viewpoint</span><span class="itin-act-note">Bring passport</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 5 PM</span><span class="itin-act-name">Flight to Mendoza</span><span class="itin-act-note">Via Buenos Aires</span></div>
+      </div>
+    </div>
+    <div class="itin-detail" id="itin0-d3" style="display:none;">
+      <div class="itin-detail-title">Mendoza</div>
+      <span class="itin-detail-tag">Days 6–7 · Wine & Mountains</span>
+      <p class="itin-detail-body">Argentina's wine capital sits at 760 m beneath the Andes. Two days barely scratches the surface — a bicycle tour of the Luján de Cuyo wineries, a high-altitude lunch at Achaval Ferrer, and a morning drive into the Andean foothills to see Aconcagua's white summit above the clouds.</p>
+      <div class="itin-activities">
+        <div class="itin-act"><span class="itin-act-time">Morning</span><span class="itin-act-name">Cycle tour of Chacras de Coria bodegas</span><span class="itin-act-note">Book ahead</span></div>
+        <div class="itin-act"><span class="itin-act-time">Afternoon</span><span class="itin-act-name">Achaval Ferrer tasting lunch</span><span class="itin-act-note">4 courses + 6 wines</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 7</span><span class="itin-act-name">Aconcagua base camp drive</span><span class="itin-act-note">Half-day excursion</span></div>
+      </div>
+    </div>
+    <div class="itin-detail" id="itin0-d4" style="display:none;">
+      <div class="itin-detail-title">Bariloche</div>
+      <span class="itin-detail-tag">Days 8–10 · Lakes & Andes</span>
+      <p class="itin-detail-body">San Carlos de Bariloche is Argentina's alpine jewel — a Swiss-Germanic town on the edge of Nahuel Huapi National Park. Three days for hiking, kayaking, and eating spectacular chocolate. In winter, Cerro Catedral is Andean skiing at its finest.</p>
+      <div class="itin-activities">
+        <div class="itin-act"><span class="itin-act-time">Day 8</span><span class="itin-act-name">Circuito Chico boat & road tour</span><span class="itin-act-note">Half-day</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 9</span><span class="itin-act-name">Hike Cerro Campanario summit</span><span class="itin-act-note">2 hrs round trip</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 10</span><span class="itin-act-name">Kayak Nahuel Huapi, fly home</span><span class="itin-act-note">Morning flight</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="itin-panel" id="itin-1">
+    <div class="itin-days">
+      <div class="itin-day active" onclick="switchDay(this, 'itin1-d1')">
+        <div class="itin-day-num">Day 1–2</div>
+        <div class="itin-day-title">Buenos Aires</div>
+      </div>
+      <div class="itin-day" onclick="switchDay(this, 'itin1-d2')">
+        <div class="itin-day-num">Day 3–4</div>
+        <div class="itin-day-title">Ushuaia</div>
+      </div>
+      <div class="itin-day" onclick="switchDay(this, 'itin1-d3')">
+        <div class="itin-day-num">Day 5–10</div>
+        <div class="itin-day-title">El Calafate & Los Glaciares</div>
+      </div>
+      <div class="itin-day" onclick="switchDay(this, 'itin1-d4')">
+        <div class="itin-day-num">Day 11–14</div>
+        <div class="itin-day-title">El Chaltén & Fitz Roy</div>
+      </div>
+    </div>
+    <div class="itin-detail" id="itin1-d1">
+      <div class="itin-detail-title">Buenos Aires</div>
+      <span class="itin-detail-tag">Days 1–2 · Gateway City</span>
+      <p class="itin-detail-body">Arrive, recover from the long flight, and immerse yourself in Recoleta and Palermo. Eat steak at a proper parrilla. Stock up on trekking supplies. Take the overnight flight to Ushuaia.</p>
+      <div class="itin-activities">
+        <div class="itin-act"><span class="itin-act-time">Day 1</span><span class="itin-act-name">Recoleta Cemetery & Cemetery walks</span><span class="itin-act-note">Evita's tomb</span></div>
+        <div class="itin-act"><span class="itin-act-time">Evening</span><span class="itin-act-name">Parilla dinner at La Cabrera</span><span class="itin-act-note">Book far ahead</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 2 PM</span><span class="itin-act-name">Stock gear at Patagonia store</span><span class="itin-act-note">Late-night flight south</span></div>
+      </div>
+    </div>
+    <div class="itin-detail" id="itin1-d2" style="display:none;">
+      <div class="itin-detail-title">Ushuaia</div>
+      <span class="itin-detail-tag">Days 3–4 · The End of the World</span>
+      <p class="itin-detail-body">The world's southernmost city. Hike in Tierra del Fuego National Park, take the famous Fin del Mundo train, and sail the Beagle Channel to see sea lions and cormorants. On a clear day you can see Cape Horn.</p>
+      <div class="itin-activities">
+        <div class="itin-act"><span class="itin-act-time">Day 3</span><span class="itin-act-name">Tierra del Fuego NP hike</span><span class="itin-act-note">Lago Roca circuit</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 4 AM</span><span class="itin-act-name">Beagle Channel catamaran</span><span class="itin-act-note">Sea lions & penguins</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 4 PM</span><span class="itin-act-name">Fly to El Calafate</span><span class="itin-act-note">50-min flight</span></div>
+      </div>
+    </div>
+    <div class="itin-detail" id="itin1-d3" style="display:none;">
+      <div class="itin-detail-title">El Calafate & Glaciers</div>
+      <span class="itin-detail-tag">Days 5–10 · Ice World</span>
+      <p class="itin-detail-body">Perito Moreno Glacier is one of the few glaciers on earth still advancing. Watch enormous seracs calve into the milky Canal de los Témpanos. Take the Minitrekking or Big Ice expeditions to walk on the glacier itself. Day trips to Glaciar Upsala by boat.</p>
+      <div class="itin-activities">
+        <div class="itin-act"><span class="itin-act-time">Days 5–6</span><span class="itin-act-name">Perito Moreno walkways & trekking</span><span class="itin-act-note">Full days</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 7</span><span class="itin-act-name">Lago Argentino boat to Upsala</span><span class="itin-act-note">Full-day cruise</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 8</span><span class="itin-act-name">Big Ice expedition on Perito Moreno</span><span class="itin-act-note">4-hr ice walk</span></div>
+      </div>
+    </div>
+    <div class="itin-detail" id="itin1-d4" style="display:none;">
+      <div class="itin-detail-title">El Chaltén</div>
+      <span class="itin-detail-tag">Days 11–14 · Fitz Roy & the Trekker's Mecca</span>
+      <p class="itin-detail-body">The trekking capital of Argentina. Fitz Roy and Cerro Torre rise from the icefield in impossible granite spires. Free access to all trails — no permits required. The Laguna de los Tres hike for the full Fitz Roy view is a spiritual experience. Budget a weather day — storms can be sudden and total.</p>
+      <div class="itin-activities">
+        <div class="itin-act"><span class="itin-act-time">Day 11</span><span class="itin-act-name">Laguna Torre trail</span><span class="itin-act-note">18 km round trip</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 12</span><span class="itin-act-name">Laguna de los Tres — Fitz Roy base</span><span class="itin-act-note">22 km, 8 hrs</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 13</span><span class="itin-act-name">Mirador Piedras Blancas</span><span class="itin-act-note">Glacier views</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 14</span><span class="itin-act-name">Bus to Calafate, fly to Buenos Aires</span><span class="itin-act-note">Departure</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="itin-panel" id="itin-2">
+    <div class="itin-days">
+      <div class="itin-day active" onclick="switchDay(this, 'itin2-d1')">
+        <div class="itin-day-num">Days 1–5</div>
+        <div class="itin-day-title">Buenos Aires & Pampas</div>
+      </div>
+      <div class="itin-day" onclick="switchDay(this, 'itin2-d2')">
+        <div class="itin-day-num">Days 6–8</div>
+        <div class="itin-day-title">Salta & the North</div>
+      </div>
+      <div class="itin-day" onclick="switchDay(this, 'itin2-d3')">
+        <div class="itin-day-num">Days 9–10</div>
+        <div class="itin-day-title">Iguazú Falls</div>
+      </div>
+      <div class="itin-day" onclick="switchDay(this, 'itin2-d4')">
+        <div class="itin-day-num">Days 11–14</div>
+        <div class="itin-day-title">Mendoza & Wine</div>
+      </div>
+      <div class="itin-day" onclick="switchDay(this, 'itin2-d5')">
+        <div class="itin-day-num">Days 15–21</div>
+        <div class="itin-day-title">Patagonia: Calafate & Chaltén</div>
+      </div>
+    </div>
+    <div class="itin-detail" id="itin2-d1">
+      <div class="itin-detail-title">Buenos Aires & the Pampas</div>
+      <span class="itin-detail-tag">Days 1–5 · Deep Dive into the Capital</span>
+      <p class="itin-detail-body">Five days to truly know Buenos Aires — each barrio has its own soul, from the tango bars of San Telmo to the design boutiques of Palermo Soho, the Jewish Once to the Italian Abasto. Day trip to an estancia on the Pampas for a traditional gaucho asado.</p>
+      <div class="itin-activities">
+        <div class="itin-act"><span class="itin-act-time">Day 3</span><span class="itin-act-name">Estancia day trip — Gaucho show & asado</span><span class="itin-act-note">2 hrs from BsAs</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 4</span><span class="itin-act-name">Teatro Colón opera or ballet</span><span class="itin-act-note">Book weeks ahead</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 5</span><span class="itin-act-name">Tigre delta boat tour</span><span class="itin-act-note">Day trip</span></div>
+      </div>
+    </div>
+    <div class="itin-detail" id="itin2-d2" style="display:none;">
+      <div class="itin-detail-title">Salta & the Northwest</div>
+      <span class="itin-detail-tag">Days 6–8 · Colonial & Andean</span>
+      <p class="itin-detail-body">Fly to Salta, Argentina's most beautiful colonial city. Three days for the Quebrada de Humahuaca (a UNESCO site), the painted hills of Serranías del Hornocal, and the famous Tren a las Nubes (Train to the Clouds) at 4,220 m.</p>
+      <div class="itin-activities">
+        <div class="itin-act"><span class="itin-act-time">Day 6</span><span class="itin-act-name">Salta city — cathedral & MAAM museum</span><span class="itin-act-note">Inca mummies</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 7</span><span class="itin-act-name">Quebrada de Humahuaca drive</span><span class="itin-act-note">Full day</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 8</span><span class="itin-act-name">Tren a las Nubes</span><span class="itin-act-note">All-day journey</span></div>
+      </div>
+    </div>
+    <div class="itin-detail" id="itin2-d3" style="display:none;">
+      <div class="itin-detail-title">Iguazú Falls</div>
+      <span class="itin-detail-tag">Days 9–10 · Thundering Cataracts</span>
+      <p class="itin-detail-body">The falls need two full days — Argentine and Brazilian sides. The Argentine national park also contains subtropical jungle teeming with toucans, coatis, and brilliant butterflies. Moonlit visits on full moon nights are occasionally possible.</p>
+      <div class="itin-activities">
+        <div class="itin-act"><span class="itin-act-time">Day 9</span><span class="itin-act-name">Argentine side — Garganta del Diablo</span><span class="itin-act-note">Full day</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 10</span><span class="itin-act-name">Brazilian panoramic + boat safari</span><span class="itin-act-note">Get soaked</span></div>
+      </div>
+    </div>
+    <div class="itin-detail" id="itin2-d4" style="display:none;">
+      <div class="itin-detail-title">Mendoza Wine Region</div>
+      <span class="itin-detail-tag">Days 11–14 · Malbec & Mountains</span>
+      <p class="itin-detail-body">Four days in Mendoza allows a proper exploration of the wine regions: Luján de Cuyo for the Malbec heartland, the Valle de Uco at 1,200 m for high-altitude Cabernet Franc, and a white-water rafting day on the Mendoza River.</p>
+      <div class="itin-activities">
+        <div class="itin-act"><span class="itin-act-time">Day 11</span><span class="itin-act-name">Luján de Cuyo — Catena Zapata & Zuccardi</span><span class="itin-act-note">Bookings essential</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 12</span><span class="itin-act-name">Valle de Uco — O. Fournier + Salentein</span><span class="itin-act-note">Full day south</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 13</span><span class="itin-act-name">White-water rafting, Mendoza River</span><span class="itin-act-note">Grade III–IV</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 14</span><span class="itin-act-name">Aconcagua base camp drive</span><span class="itin-act-note">6,961 m in sight</span></div>
+      </div>
+    </div>
+    <div class="itin-detail" id="itin2-d5" style="display:none;">
+      <div class="itin-detail-title">Patagonia Grand Finale</div>
+      <span class="itin-detail-tag">Days 15–21 · The Ice & Rock Cathedral</span>
+      <p class="itin-detail-body">The grand finale. Three nights in El Calafate for the glaciers, then four nights in El Chaltén for the trekking. Allow a weather day — Patagonian storms are legendary. Return to Buenos Aires via Calafate for a final night before departure.</p>
+      <div class="itin-activities">
+        <div class="itin-act"><span class="itin-act-time">Days 15–17</span><span class="itin-act-name">El Calafate — Perito Moreno & Upsala</span><span class="itin-act-note">Ice trekking day</span></div>
+        <div class="itin-act"><span class="itin-act-time">Days 18–20</span><span class="itin-act-name">El Chaltén — Fitz Roy & Cerro Torre</span><span class="itin-act-note">Laguna de los Tres</span></div>
+        <div class="itin-act"><span class="itin-act-time">Day 21</span><span class="itin-act-name">Return Buenos Aires, overnight flight home</span><span class="itin-act-note">Aerolineas + long haul</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOTELS -->
+<section id="hotels">
+  <div class="section-label">Where to Stay</div>
+  <h2 class="section-title">Exceptional <em>Accommodation</em></h2>
+  <p class="section-body">From Patagonian lodges perched above glacial lakes to Buenos Aires boutique hotels in converted belle époque mansions.</p>
+  <div class="hotels-scroll">
+    <div class="hotel-card">
+      <div class="hotel-tier">★★★★★ Luxury</div>
+      <div class="hotel-name">Explora Patagonia</div>
+      <div class="hotel-location">Lodge at Puerto Natales · Patagonia</div>
+      <p class="hotel-desc">The legendary all-inclusive lodge that invented the modern Patagonian luxury experience. Remote, immaculate, and guided by the finest trekking experts in the region. Every detail considered, every view framed.</p>
+      <div class="hotel-features">
+        <div class="hotel-feat">All Inclusive</div>
+        <div class="hotel-feat">Guided Hikes</div>
+        <div class="hotel-feat">Lake Views</div>
+        <div class="hotel-feat">Spa</div>
+      </div>
+      <div class="hotel-price">
+        <span class="hotel-price-from">From</span>
+        <span class="hotel-price-num">$850</span>
+        <span class="hotel-price-per">/ night incl.</span>
+      </div>
+    </div>
+    <div class="hotel-card">
+      <div class="hotel-tier">★★★★★ Boutique</div>
+      <div class="hotel-name">Palacio Duhau Park Hyatt</div>
+      <div class="hotel-location">Recoleta · Buenos Aires</div>
+      <p class="hotel-desc">An early 20th-century French palace with a glass-enclosed gallery connecting to a modern tower. Gardens, a wine cellar of extraordinary depth, and the Duhau restaurant — one of Buenos Aires's finest tables.</p>
+      <div class="hotel-features">
+        <div class="hotel-feat">Belle Époque</div>
+        <div class="hotel-feat">Garden</div>
+        <div class="hotel-feat">Wine Cellar</div>
+        <div class="hotel-feat">Spa Pool</div>
+      </div>
+      <div class="hotel-price">
+        <span class="hotel-price-from">From</span>
+        <span class="hotel-price-num">$420</span>
+        <span class="hotel-price-per">/ night</span>
+      </div>
+    </div>
+    <div class="hotel-card">
+      <div class="hotel-tier">★★★★★ Wine Estate</div>
+      <div class="hotel-name">The Vines Resort & Spa</div>
+      <div class="hotel-location">Valle de Uco · Mendoza</div>
+      <p class="hotel-desc">Private vineyard villas in the high-altitude Valle de Uco with uninterrupted Andes views. Wake to frost on the vines, taste your hosts' Malbec at 1,200 metres, and watch the Andes turn pink at sunset.</p>
+      <div class="hotel-features">
+        <div class="hotel-feat">Private Villas</div>
+        <div class="hotel-feat">Own Vineyard</div>
+        <div class="hotel-feat">Andes Views</div>
+        <div class="hotel-feat">Cellar Tours</div>
+      </div>
+      <div class="hotel-price">
+        <span class="hotel-price-from">From</span>
+        <span class="hotel-price-num">$650</span>
+        <span class="hotel-price-per">/ night</span>
+      </div>
+    </div>
+    <div class="hotel-card">
+      <div class="hotel-tier">★★★★ Boutique</div>
+      <div class="hotel-name">Awasi Iguazú</div>
+      <div class="hotel-location">Iguazú National Park · Misiones</div>
+      <p class="hotel-desc">Eleven private villas inside the national park — wake to the sound of the falls, watch toucans from your plunge pool terrace, and access the park before it opens to the public. The best way to experience Iguazú.</p>
+      <div class="hotel-features">
+        <div class="hotel-feat">Private Villas</div>
+        <div class="hotel-feat">Park Access</div>
+        <div class="hotel-feat">Plunge Pool</div>
+        <div class="hotel-feat">All Inclusive</div>
+      </div>
+      <div class="hotel-price">
+        <span class="hotel-price-from">From</span>
+        <span class="hotel-price-num">$980</span>
+        <span class="hotel-price-per">/ night incl.</span>
+      </div>
+    </div>
+    <div class="hotel-card">
+      <div class="hotel-tier">★★★★ Design</div>
+      <div class="hotel-name">Mine Hotel Boutique</div>
+      <div class="hotel-location">Palermo Soho · Buenos Aires</div>
+      <p class="hotel-desc">A converted townhouse in the heart of Palermo's design district. Lush patio garden, beautifully curated rooms, and a genuinely helpful concierge who actually knows Buenos Aires. The city's best mid-range luxury.</p>
+      <div class="hotel-features">
+        <div class="hotel-feat">Garden Patio</div>
+        <div class="hotel-feat">Boutique</div>
+        <div class="hotel-feat">Central Palermo</div>
+        <div class="hotel-feat">Pool</div>
+      </div>
+      <div class="hotel-price">
+        <span class="hotel-price-from">From</span>
+        <span class="hotel-price-num">$180</span>
+        <span class="hotel-price-per">/ night</span>
+      </div>
+    </div>
+    <div class="hotel-card">
+      <div class="hotel-tier">★★★★ Wilderness</div>
+      <div class="hotel-name">El Chaltén Mountain Lodges</div>
+      <div class="hotel-location">El Chaltén · Santa Cruz</div>
+      <p class="hotel-desc">Rustic luxury on the edge of the Los Glaciares wilderness. Step from your door onto the trailhead to Fitz Roy. After a long day on the mountain, return to hearty Patagonian lamb and a fire. Simple perfection.</p>
+      <div class="hotel-features">
+        <div class="hotel-feat">Trail Access</div>
+        <div class="hotel-feat">Mountain Views</div>
+        <div class="hotel-feat">Guided Hikes</div>
+        <div class="hotel-feat">Cozy</div>
+      </div>
+      <div class="hotel-price">
+        <span class="hotel-price-from">From</span>
+        <span class="hotel-price-num">$280</span>
+        <span class="hotel-price-per">/ night</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WILDLIFE -->
+<section id="wildlife">
+  <div class="section-label">Natural Heritage</div>
+  <h2 class="section-title">Wildlife of <em>Argentina</em></h2>
+  <p class="section-body">One of the world's most biodiverse countries — from the subtropical north to the sub-Antarctic south, Argentina's fauna is endlessly surprising.</p>
+  <div class="wildlife-grid">
+    <div class="wildlife-item">
+      <div class="wildlife-bg"></div>
+      <div class="wildlife-overlay"></div>
+      <div class="wildlife-name">Southern Right Whale<span class="wildlife-sci">Eubalaena australis</span></div>
+    </div>
+    <div class="wildlife-item">
+      <div class="wildlife-bg"></div>
+      <div class="wildlife-overlay"></div>
+      <div class="wildlife-name">Andean Condor<span class="wildlife-sci">Vultur gryphus</span></div>
+    </div>
+    <div class="wildlife-item">
+      <div class="wildlife-bg"></div>
+      <div class="wildlife-overlay"></div>
+      <div class="wildlife-name">Puma<span class="wildlife-sci">Puma concolor</span></div>
+    </div>
+    <div class="wildlife-item">
+      <div class="wildlife-bg"></div>
+      <div class="wildlife-overlay"></div>
+      <div class="wildlife-name">Magellanic Penguin<span class="wildlife-sci">Spheniscus magellanicus</span></div>
+    </div>
+    <div class="wildlife-item">
+      <div class="wildlife-bg"></div>
+      <div class="wildlife-overlay"></div>
+      <div class="wildlife-name">Capybara<span class="wildlife-sci">Hydrochoerus hydrochaeris</span></div>
+    </div>
+    <div class="wildlife-item">
+      <div class="wildlife-bg"></div>
+      <div class="wildlife-overlay"></div>
+      <div class="wildlife-name">Orca<span class="wildlife-sci">Orcinus orca</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="section-label">Testimonials</div>
+  <h2 class="section-title">Travellers Who <em>Found It</em></h2>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-quote">Standing at the Garganta del Diablo, surrounded by water, mist, and the roar of a thousand rivers — I finally understood why every superlative falls short. Argentina simply has to be felt.</p>
+      <div class="review-author">
+        <div class="review-avatar">MH</div>
+        <div>
+          <div class="review-name">Marcus Holloway</div>
+          <div class="review-from">Edinburgh, Scotland · Iguazú</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-quote">Three weeks in Patagonia changed how I move through the world. The scale rewires your brain. The silence is something you can feel pressing against your skin. I'm already planning the return.</p>
+      <div class="review-author">
+        <div class="review-avatar">SL</div>
+        <div>
+          <div class="review-name">Sofia Lindqvist</div>
+          <div class="review-from">Stockholm, Sweden · Patagonia</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-quote">The wine tasting at Catena Zapata in the shadow of the Andes, followed by an asado at a Mendoza bodega — these are memories that will outlast me. Argentine hospitality is quite simply the best on earth.</p>
+      <div class="review-author">
+        <div class="review-avatar">JP</div>
+        <div>
+          <div class="review-name">James Perreira</div>
+          <div class="review-from">Toronto, Canada · Mendoza</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRACTICAL INFO -->
+<section id="practical">
+  <div class="section-label">Essential Information</div>
+  <h2 class="section-title">Plan Your <em>Trip</em></h2>
+  <p class="section-body">Everything you need to know before you arrive — visas, currency, safety, health, and how to move through a country the size of Europe.</p>
+  <div class="practical-grid">
+    <div>
+      <div class="prac-block">
+        <h3>✈ Getting There & Around</h3>
+        <table class="prac-table">
+          <tr><td>Main Gateway</td><td>Buenos Aires Ministro Pistarini (EZE), also Córdoba (COR)</td></tr>
+          <tr><td>International Airlines</td><td>Aerolíneas Argentinas, LATAM, Iberia, British Airways, Air France, Lufthansa, American, United</td></tr>
+          <tr><td>Domestic Flights</td><td>Aerolíneas Argentinas and Flybondi connect all major cities. Budget for internal flights — distances are huge.</td></tr>
+          <tr><td>Long-Distance Bus</td><td>Argentina's luxury bus network (cama/semicama) is excellent. Buenos Aires–Mendoza: ~13 hrs. Buenos Aires–Bariloche: ~24 hrs.</td></tr>
+          <tr><td>Car Rental</td><td>Essential in Mendoza and Patagonia. International licence + credit card required. Beware fuel in Patagonia.</td></tr>
+        </table>
+      </div>
+      <div class="prac-block" style="margin-top: 3rem;">
+        <h3>💰 Money & Budget</h3>
+        <table class="prac-table">
+          <tr><td>Currency</td><td>Argentine Peso (ARS). Always carry some cash — many places don't accept cards.</td></tr>
+          <tr><td>ATMs</td><td>Widespread in cities. In Patagonia, withdraw cash in El Calafate before heading to El Chaltén.</td></tr>
+          <tr><td>Budget Travel</td><td>From ~$60/day staying in hostels, eating local.</td></tr>
+          <tr><td>Mid-Range</td><td>$150–300/day for boutique hotels and good restaurants.</td></tr>
+          <tr><td>Luxury</td><td>$500–$1,500+/day for top lodges (often all-inclusive).</td></tr>
+          <tr><td>Tipping</td><td>10% in restaurants is standard. Taxi drivers round up. Tour guides: $5–10 USD per day.</td></tr>
+        </table>
+      </div>
+    </div>
+    <div>
+      <div class="prac-block">
+        <h3>📋 Visas & Entry</h3>
+        <table class="prac-table">
+          <tr><td>Visa-Free</td><td>UK, USA, Canada, EU, Australia, and most Western nations — up to 90 days.</td></tr>
+          <tr><td>Passport Validity</td><td>Must be valid for the duration of your stay.</td></tr>
+          <tr><td>Entry Card</td><td>Customs form completed on arrival — keep your copy for exit.</td></tr>
+          <tr><td>Extensions</td><td>90-day extensions available at immigration offices in BA. Or exit to Uruguay (2 hrs) and re-enter.</td></tr>
+          <tr><td>Travel Insurance</td><td>Strongly recommended. Medical costs for emergency evacuation from Patagonia can be very high.</td></tr>
+        </table>
+      </div>
+      <div class="prac-block" style="margin-top: 3rem;">
+        <h3>🏥 Health & Safety</h3>
+        <table class="prac-table">
+          <tr><td>Vaccinations</td><td>No mandatory vaccinations. Hepatitis A & B, Typhoid recommended. Yellow Fever if visiting Iguazú.</td></tr>
+          <tr><td>Water</td><td>Tap water is safe in Buenos Aires and most cities. In Patagonia, drink from glacial streams (safe) or use a filter.</td></tr>
+          <tr><td>Safety — Cities</td><td>Normal big-city precautions. Buenos Aires: be aware in La Boca after dark and on the Subte.</td></tr>
+          <tr><td>Safety — Patagonia</td><td>Weather changes rapidly and violently. Always carry emergency layers, map, and food. Register hike plans.</td></tr>
+          <tr><td>Altitude</td><td>Acclimatise before high Andean regions (Jujuy, Salta). Allow 2–3 days before strenuous activity above 3,000 m.</td></tr>
+          <tr><td>Emergency</td><td>Police: 101 · Medical: 107 · Fire: 100 · Tourist Police (BA): 0800 999 5000</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-banner" id="plan">
+  <div>
+    <div class="section-label">Ready to Go</div>
+    <div class="cta-title">Your Argentina<br>Awaits</div>
+    <p class="cta-sub">Let us design a journey that matches your spirit — whether you're chasing glaciers, tasting Malbec, or learning to tango.</p>
+  </div>
+  <div class="cta-actions">
+    <a href="#" class="btn-dark">Start Planning Now</a>
+    <div class="cta-note">Free consultation · No obligation</div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo">Visit<span>Argentina</span></a>
+      <p class="footer-tagline">A curated guide to one of the world's most extraordinary travel destinations. From Patagonia's ice fields to Buenos Aires's milongas — we help you find the Argentina that matters.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Destinations</h4>
+      <ul>
+        <li><a href="#destinations">Patagonia</a></li>
+        <li><a href="#destinations">Buenos Aires</a></li>
+        <li><a href="#destinations">Mendoza</a></li>
+        <li><a href="#destinations">Iguazú Falls</a></li>
+        <li><a href="#destinations">Salta & the North</a></li>
+        <li><a href="#destinations">Lake District</a></li>
+        <li><a href="#destinations">Tierra del Fuego</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Experiences</h4>
+      <ul>
+        <li><a href="#experiences">Trekking & Climbing</a></li>
+        <li><a href="#experiences">Wine & Gastronomy</a></li>
+        <li><a href="#experiences">Tango & Culture</a></li>
+        <li><a href="#experiences">Wildlife Safaris</a></li>
+        <li><a href="#experiences">Ski & Snow</a></li>
+        <li><a href="#experiences">Polo & Estancias</a></li>
+        <li><a href="#experiences">Kayaking & Adventure</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Plan Your Trip</h4>
+      <ul>
+        <li><a href="#itinerary">Itineraries</a></li>
+        <li><a href="#hotels">Hotels & Lodges</a></li>
+        <li><a href="#seasons">Best Time to Visit</a></li>
+        <li><a href="#practical">Visas & Entry</a></li>
+        <li><a href="#practical">Getting Around</a></li>
+        <li><a href="#practical">Health & Safety</a></li>
+        <li><a href="#plan">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 VisitArgentina · All rights reserved</div>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Use</a>
+      <a href="#">Cookie Settings</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Itinerary tab switching
+  function switchItin(idx) {
+    document.querySelectorAll('.itin-tab').forEach((t,i) => t.classList.toggle('active', i===idx));
+    document.querySelectorAll('.itin-panel').forEach((p,i) => p.classList.toggle('active', i===idx));
+  }
+
+  // Day switching within itinerary panel
+  function switchDay(el, detailId) {
+    const panel = el.closest('.itin-panel');
+    panel.querySelectorAll('.itin-day').forEach(d => d.classList.remove('active'));
+    el.classList.add('active');
+    panel.querySelectorAll('.itin-detail').forEach(d => d.style.display = 'none');
+    const target = document.getElementById(detailId);
+    if (target) target.style.display = 'block';
+  }
+
+  // Smooth nav highlight
+  const sections = document.querySelectorAll('section[id], div[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(a => {
+          a.style.color = a.getAttribute('href') === '#' + entry.target.id ? 'var(--gold-light)' : '';
+        });
+      }
+    });
+  }, { threshold: 0.4 });
+  sections.forEach(s => observer.observe(s));
+
+  // Subtle parallax on hero
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    const heroContent = document.querySelector('.hero-content');
+    if (heroContent && y < window.innerHeight) {
+      heroContent.style.transform = `translateY(${y * 0.25}px)`;
+      heroContent.style.opacity = 1 - y / window.innerHeight * 1.5;
+    }
+  });
+</script>
+</body>
+</html>
